@@ -1,0 +1,66 @@
+h1{
+    color: blueviolet;
+    text-align: center;
+    animation-name: movedownwards;
+    animation-duration: 2s;
+}
+.First{
+    color: aquamarine;
+    text-align: center;
+    animation-name: moveinleft;
+    animation-duration: 2s;
+}
+.Second{
+    color:cornflowerblue;
+    animation-name: moveright;
+    animation-duration: 2s;
+    text-align: center;
+}
+#bye{
+    color: brown;
+    text-align: center;
+    animation-name: moveup;
+    animation-duration: 2s;
+}
+@keyframes moveup{
+    0%{
+        opacity: 0;
+        transform: translateY(100px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+@keyframes moveright{
+    0%{
+        opacity: 0;
+        transform: translateX(100px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+@keyframes movedownwards{
+    0%{
+        opacity: 0;
+        transform: translateY(-100px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+@keyframes moveinleft{
+    0%{
+        opacity: 0;
+        transform: translateX(-100px);
+
+    }
+    100%{
+        opacity: 1;
+        transform: translateX(0px);
+
+    }
+}
